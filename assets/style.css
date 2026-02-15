@@ -1,0 +1,90 @@
+:root {
+  --ior-bg: #061124;
+  --ior-bg-card: rgba(12, 25, 52, 0.88);
+  --ior-ink: #e8f2ff;
+  --ior-accent: #49d8ff;
+  --ior-accent-2: #8d7bff;
+  --ior-border: rgba(73, 216, 255, 0.22);
+}
+
+.ior-course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.ior-card {
+  background: radial-gradient(circle at top right, rgba(141, 123, 255, 0.22), transparent 55%), var(--ior-bg-card);
+  border: 1px solid var(--ior-border);
+  border-radius: 14px;
+  overflow: hidden;
+  color: var(--ior-ink);
+  box-shadow: 0 16px 30px rgba(4, 10, 25, 0.4);
+}
+
+.ior-card img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+.ior-card h3,
+.ior-card p {
+  padding: 0 1rem;
+}
+
+.ior-card h3 a {
+  color: var(--ior-accent);
+  text-decoration: none;
+}
+
+.ior-outline {
+  margin-top: 2rem;
+  border-left: 3px solid var(--ior-accent);
+  padding-left: 1rem;
+}
+
+.ior-protected-video {
+  position: relative;
+  margin-top: 1.5rem;
+  border: 1px solid var(--ior-border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #000;
+}
+
+.ior-protected-video video {
+  width: 100%;
+  display: block;
+}
+
+.ior-watermark {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 3;
+  font-size: .8rem;
+  color: rgba(255,255,255,.82);
+  background: rgba(0,0,0,.42);
+  padding: .35rem .55rem;
+  border-radius: 7px;
+}
+
+.ior-legal-warning {
+  margin: 0;
+  padding: .7rem 1rem;
+  font-size: .92rem;
+  color: #ffd9d9;
+  background: rgba(108, 7, 35, .72);
+}
+
+.ior-subscriptions-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ior-subscriptions-table th,
+.ior-subscriptions-table td {
+  border-bottom: 1px solid rgba(95, 125, 170, .25);
+  padding: .65rem;
+}
